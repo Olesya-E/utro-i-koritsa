@@ -1431,4 +1431,36 @@ main {
     object-fit: contain !important;
   }
 }
+}
 
+@media (max-width: 600px) {
+  /* Ставим карточки по одной в ряд на всю ширину телефона */
+  .article-list,
+  .category-list {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  .article-list .article-card,
+  .category-list .category-card {
+    height: auto !important;
+    min-height: 220px !important;
+    max-height: none !important;
+    padding: 42px 18px 18px !important;
+  }
+
+  /* Блок 04 тоже во всю ширину, а цитата аккуратно под ним */
+  .bottom-row .featured-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 220px !important;
+    min-height: 220px !important;
+    max-height: 220px !important;
+  }
+
+  .bottom-row .right-quote {
+    width: 100% !important;
+    margin-top: 14px !important;
+    min-height: auto !important;
+  }
+}
