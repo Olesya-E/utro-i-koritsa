@@ -1,0 +1,1434 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #FAF5ED;
+  color: #2D1E17;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.5;
+  padding: 32px 24px;
+}
+
+main {
+  max-width: 1540px;
+  margin: 0 auto;
+}
+
+/* Шапка */
+.masthead {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.masthead-rule {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #C8B69E;
+  border-bottom: 3px double #C8B69E;
+  padding: 10px 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2.2px;
+  color: #5E4B41;
+  margin-bottom: 28px;
+}
+
+.masthead-rule span:first-child {
+  color: #B85D32;
+}
+
+.brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 64px;
+  font-weight: 700;
+  color: #2D1E17;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.brand i {
+  color: #B85D32;
+  font-weight: 500;
+}
+
+.subtitle {
+  margin-top: 12px;
+  font-size: 16px;
+  color: #5E4B41;
+}
+
+/* Трёхколоночный разворот */
+.editorial-spread {
+  display: grid;
+  grid-template-columns: 440px 1fr 440px;
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* Одинаковая геометрия для обеих боковых колонок */
+.articles-column,
+.categories-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-heading {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #D8CBB8;
+  padding-bottom: 10px;
+}
+
+.section-heading p {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #B85D32;
+}
+
+.section-heading h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+}
+
+/* Единые списки с равными отступами для левой и правой колонок */
+.article-list,
+.category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+/* Левая колонка: статьи */
+.article-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #FFFDF9;
+  border: 1px solid #E6DCCE;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.article-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(45, 30, 23, 0.08);
+  border-color: #C8B69E;
+}
+
+.article-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #B85D32;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.article-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.article-card p {
+  font-size: 13px;
+  color: #5E4B41;
+  margin-bottom: 14px;
+}
+
+.article-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #7A6558;
+  font-weight: 500;
+  padding-top: 8px;
+  border-top: 1px solid #F2E8D9;
+}
+
+/* Центральная колонка: главное фото */
+.hero-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-image-wrap {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(45, 30, 23, 0.12);
+}
+
+.hero-image-wrap img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+.issue-stamp {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(250, 245, 237, 0.92);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2D1E17;
+}
+
+.hero-copy {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px 24px;
+  border-top: 1px solid #D8CBB8;
+  border-bottom: 1px solid #D8CBB8;
+}
+
+.ornament {
+  color: #B85D32;
+  font-size: 18px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.hero-copy p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  line-height: 1.45;
+  color: #2D1E17;
+}
+
+/* Правая колонка: разделы выпечки */
+.category-card {
+  flex: 1;
+  min-height: 185px;
+  position: relative;
+  width: 100%;
+  border: 1px solid #E6DCCE;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+  color: #FFF;
+  font-family: inherit;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(45, 30, 23, 0.14);
+}
+
+.category-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.05);
+}
+
+.category-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(30, 18, 12, 0.85), rgba(30, 18, 12, 0.18));
+}
+
+.category-number {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.9;
+}
+
+.category-arrow {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 18px;
+}
+
+.category-copy {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+}
+
+.category-copy strong {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.category-sub {
+  display: block;
+  font-size: 12px;
+  color: #F3D5B5;
+  margin-top: 6px;
+  font-weight: 400;
+}
+
+/* Сезонная плашка */
+.season-note {
+  margin: 48px 0 32px;
+  background: #F2E8D9;
+  border-radius: 12px;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.season-note span {
+  background: #B85D32;
+  color: #FFF;
+  font-size: 11px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 1px;
+}
+
+/* Подвал с цитатой */
+footer {
+  text-align: center;
+  padding-top: 16px;
+}
+
+.book-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: #B85D32;
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+
+.book-divider::before,
+.book-divider::after {
+  content: "";
+  height: 1px;
+  width: 140px;
+  background: #D8CBB8;
+}
+
+footer blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 26px;
+  max-width: 640px;
+  margin: 0 auto 24px;
+  color: #2D1E17;
+}
+
+.quote-author {
+  display: block;
+  max-width: 640px;
+  text-align: right;
+  font-style: italic;
+  font-size: 14px;
+  color: #B85D32;
+  margin: -12px auto 28px;
+}
+
+footer nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+footer nav a {
+  color: #5E4B41;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+footer nav a:hover {
+  color: #B85D32;
+}
+
+.copyright {
+  font-size: 12px;
+  color: #8C776A;
+}
+
+/* Модальные окна */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(25, 16, 11, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-panel {
+  background: #FAF5ED;
+  max-width: 96vw;
+  width: 100%;
+  border-radius: 16px;
+  padding: 28px 32px;
+  position: relative;
+  max-height: 94vh;
+  overflow-y: auto;
+}
+
+.close-btn {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 32px;
+  cursor: pointer;
+  color: #2D1E17;
+  z-index: 10;
+  line-height: 1;
+}
+
+.kicker {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #B85D32;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.modal-panel h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  margin-bottom: 6px;
+}
+
+.modal-intro {
+  font-size: 14px;
+  color: #5E4B41;
+  margin-bottom: 24px;
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+/* Карточка-иллюстрация рецепта */
+.recipe-image-only {
+  height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid #E6DCCE;
+  background: #F2E8D9;
+  transition: transform 0.25s;
+}
+
+.recipe-image-only:hover {
+  transform: translateY(-4px);
+}
+
+.recipe-image-only img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+.recipe-photo-card {
+  position: relative;
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  color: #FFF;
+}
+
+.recipe-photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.recipe-photo-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20, 12, 8, 0.9), rgba(20, 12, 8, 0.15));
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.recipe-photo-overlay span {
+  font-size: 11px;
+  color: #F3D5B5;
+  margin-bottom: 4px;
+}
+
+.recipe-photo-overlay h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.recipe-photo-overlay p {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+/* Увеличенный рецепт (Лайтбокс) */
+.lightbox-card {
+  position: relative;
+  max-width: fit-content;
+  width: auto;
+  border-radius: 16px;
+  overflow: hidden;
+  background: transparent;
+  color: #FFF;
+}
+
+.lightbox-card .close-btn {
+  color: #FFF;
+  background: rgba(0, 0, 0, 0.45);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.lightbox-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.lightbox-card img.full-recipe-img {
+  width: auto;
+  height: auto;
+  max-width: 92vw;
+  max-height: 92vh;
+  object-fit: contain;
+  display: block;
+  border-radius: 16px;
+}
+
+.lightbox-text {
+  padding: 24px 28px;
+}
+
+.time-badge {
+  background: #B85D32;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.lightbox-text h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  margin: 12px 0 8px;
+}
+
+.lightbox-text p {
+  font-size: 15px;
+  color: #F5EBE0;
+  line-height: 1.6;
+}
+
+/* Модальное окно чтения статьи */
+#articleOverlay {
+  background: linear-gradient(rgba(25, 16, 11, 0.65), rgba(25, 16, 11, 0.65)), url("images/pomegranate-bg.jpg") center / cover no-repeat;
+}
+.article-modal-card {
+  position: relative;
+  background: linear-gradient(rgba(250, 245, 237, 0.88), rgba(250, 245, 237, 0.88)), url("images/pomegranate-bg.jpg") center / cover no-repeat;
+  max-width: 1120px;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.article-modal-layout {
+  display: block;
+  overflow-y: auto;
+  padding: 36px 40px;
+}
+
+.article-modal-media {
+  float: left;
+  width: 420px;
+  max-width: 48%;
+  margin: 0 28px 18px 0;
+  background: #F2E8D9;
+  padding: 14px;
+  border-radius: 14px;
+  cursor: zoom-in;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.article-modal-media:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(45, 30, 23, 0.12);
+}
+
+.article-modal-media img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+}
+
+.article-modal-body {
+  padding: 0;
+}
+
+.article-modal-body h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  line-height: 1.15;
+  margin: 8px 0 20px;
+  color: #2D1E17;
+}
+
+.article-modal-text p {
+  font-size: 15px;
+  color: #3D2B22;
+  line-height: 1.65;
+  margin-bottom: 14px;
+  text-align: justify;
+}
+.article-modal-text h4 {
+font-family: 'Cormorant Garamond', serif;
+font-size: 24px;
+color: #B85D32;
+margin: 22px 0 8px;
+}
+/* Адаптивность */
+@media (max-width: 1024px) {
+.recipes-grid {
+grid-template-columns: repeat(3, 1fr);
+}
+}
+@media (max-width: 900px) {
+.editorial-spread {
+grid-template-columns: 1fr;
+}
+.hero-image-wrap img {
+height: 380px;
+}
+.article-modal-layout {
+grid-template-columns: 1fr;
+}
+.article-modal-media img {
+height: 240px;
+}
+.article-modal-body {
+padding: 24px;
+}
+}
+@media (max-width: 600px) {
+.brand {
+font-size: 46px;
+}
+.masthead-rule {
+flex-direction: column;
+gap: 4px;
+}
+.recipes-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+.article-card[data-article="ferritin"] {
+  background: linear-gradient(to top, rgba(25, 14, 10, 0.82), rgba(25, 14, 10, 0.2)), url("images/pomegranate-card.jpg") center / cover no-repeat;
+  color: #FFF;
+  border-color: #4A3228;
+}
+
+.article-card[data-article="ferritin"] .article-meta,
+.article-card[data-article="ferritin"] p,
+.article-card[data-article="ferritin"] .article-footer {
+  color: #F3D5B5;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Фон модального окна для второй статьи (сладкоежки) */
+#articleOverlay[data-current="cinnamon"] {
+  background: linear-gradient(rgba(45, 22, 28, 0.55), rgba(45, 22, 28, 0.55)), url("images/sweets-bg.jpg") center / 340px repeat;
+}
+
+#articleOverlay[data-current="cinnamon"] .article-modal-card {
+  background: linear-gradient(rgba(255, 248, 250, 0.92), rgba(255, 248, 250, 0.92)), url("images/sweets-bg.jpg") center / 340px repeat;
+}
+
+/* Обложка для второй карточки (сладкоежки) на главной */
+.article-card[data-article="cinnamon"] {
+  background: linear-gradient(to top, rgba(45, 22, 28, 0.88), rgba(45, 22, 28, 0.45)), url("images/sweets-bg.jpg") center / 240px repeat;
+  color: #FFF;
+  border-color: #5E3A42;
+}
+
+.article-card[data-article="cinnamon"] .article-meta,
+.article-card[data-article="cinnamon"] p,
+.article-card[data-article="cinnamon"] .article-footer {
+  color: #F8D7E0;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Вторая картинка внутри текста статьи */
+.article-inline-media {
+  clear: both;
+  float: right;
+  width: 380px;
+  max-width: 46%;
+  margin: 12px 0 18px 28px;
+  background: #F2E8D9;
+  padding: 14px;
+  border-radius: 14px;
+  cursor: zoom-in;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.article-inline-media:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(45, 30, 23, 0.12);
+}
+
+.article-inline-media img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Фон модального окна для третьей статьи (фитнес и лёгкость) */
+#articleOverlay[data-current="oven"] {
+  background: linear-gradient(rgba(15, 38, 62, 0.65), rgba(15, 38, 62, 0.65)), url("images/fitness-bg.jpg") center / cover no-repeat;
+}
+
+#articleOverlay[data-current="oven"] .article-modal-card {
+  background: linear-gradient(rgba(244, 249, 255, 0.92), rgba(244, 249, 255, 0.92)), url("images/fitness-bg.jpg") center / cover no-repeat;
+}
+
+/* Обложка для третьей карточки на главной */
+.article-card[data-article="oven"] {
+  background: linear-gradient(to top, rgba(16, 42, 72, 0.9), rgba(24, 68, 112, 0.55)), url("images/fitness-bg.jpg") center / cover no-repeat;
+  color: #FFF;
+  border-color: #2B5885;
+}
+
+.article-card[data-article="oven"] .article-meta,
+.article-card[data-article="oven"] p,
+.article-card[data-article="oven"] .article-footer {
+  color: #D4E8FF;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+/* Баннер-раздел по центру: компактный по ширине и высокий */
+.featured-banner {
+  max-width: 440px;
+  margin: 40px auto 32px;
+}
+
+.featured-card {
+  height: 260px;
+  min-height: 260px;
+  width: 100%;
+  display: block;
+}
+
+/* Сетка для 10 рецептов в галерее (ровно 5 в ряд, 2 ряда) */
+.recipes-grid.grid-seven {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+/* Фиксированная кнопка закрытия галереи, чтобы не уезжала при прокрутке */
+#galleryOverlay .close-btn {
+  position: fixed;
+  top: 24px;
+  right: 36px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #2D1E17;
+  color: #FAF5ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 150;
+}
+
+#galleryOverlay .close-btn:hover {
+  background: #B85D32;
+}
+
+/* Фоновый кулинарный узор с мягкой кремовой подложкой */
+body {
+  background: 
+    linear-gradient(rgba(250, 245, 237, 0.86), rgba(250, 245, 237, 0.86)),
+    url("images/kitchen-pattern.jpg") center / 320px repeat fixed;
+}
+
+/* Выразительная верхняя строка журнала */
+.masthead-rule {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #5C4336;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #CBBBA6;
+  box-shadow: 0 3px 0 0 #FAF5ED, 0 4px 0 0 #DFD3C3;
+}
+
+.masthead-rule span:first-child {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: none;
+  color: #8C3D19;
+}
+
+/* Выразительный подзаголовок под логотипом */
+.masthead .subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 21px;
+  font-weight: 500;
+  color: #4A352A;
+  letter-spacing: 0.4px;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.masthead .subtitle::before,
+.masthead .subtitle::after {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: #B85D32;
+  opacity: 0.6;
+}
+
+/* Выразительная верхняя строка журнала и подпись «Выходит по субботам» */
+.masthead-rule {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #5C4336;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #CBBBA6;
+  box-shadow: 0 3px 0 0 #FAF5ED, 0 4px 0 0 #DFD3C3;
+}
+
+.masthead-author {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.masthead-author span {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: none;
+  line-height: 1.1;
+  color: #8C3D19;
+}
+
+.masthead-author small {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #7D6253;
+}
+/* Баннер-раздел по центру: компактный по ширине и высокий */
+.featured-banner {
+  max-width: 440px;
+  margin: 40px auto 32px;
+}
+
+.featured-card {
+  height: 260px;
+  min-height: 260px;
+  width: 100%;
+  display: block;
+}
+
+.footer-quote-box .quote-author {
+  display: block;
+  text-align: right;
+  padding-right: 12px;
+  margin-top: 10px;
+  font-style: italic;
+  font-size: 13px;
+  color: #8C3D19;
+  letter-spacing: 0.4px;
+}
+
+/* Нижний ряд: цитата Бокюза слева, блок 04 по центру, цитата справа */
+.bottom-row {
+  display: grid;
+  grid-template-columns: 1fr 440px 1fr;
+  gap: 32px;
+  align-items: center;
+  margin: 40px 0 32px;
+}
+
+.bottom-row .left-quote {
+  grid-column: 1;
+}
+
+.bottom-row .featured-card {
+  grid-column: 2;
+}
+
+.bottom-row .right-quote {
+  grid-column: 3;
+}
+
+.footer-quote-box blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 25px;
+  line-height: 1.35;
+  color: #2D1E17;
+  margin: 14px 0 12px;
+}
+
+/* Единая сетка для верха и низа: все боковые блоки и блок 04 строго по 420px */
+main {
+  max-width: 1440px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+
+.editorial-spread,
+.bottom-row {
+  display: grid !important;
+  grid-template-columns: 420px 1fr 420px !important;
+  gap: 32px !important;
+}
+
+.bottom-row {
+  align-items: center;
+  margin: 40px 0 32px;
+}
+
+.bottom-row .featured-card {
+  grid-column: 2 !important;
+  width: 420px !important;
+  margin: 0 auto !important;
+  height: 260px !important;
+  min-height: 260px !important;
+}
+
+.footer-quote-box {
+  text-align: center;
+  padding: 12px 10px;
+}
+
+.footer-quote-box blockquote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 23px;
+  line-height: 1.35;
+  color: #2D1E17;
+  margin: 12px auto 14px;
+}
+
+.footer-quote-box .quote-author {
+  display: block;
+  text-align: right;
+  padding-right: 8px;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 18px;
+  font-weight: 600;
+  color: #8C3D19;
+}
+
+/* Единый размер (440px в ширину и 240px в высоту) для ВСЕХ карточек и блока 04 */
+main {
+  max-width: 1560px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+
+.editorial-spread {
+  display: grid !important;
+  grid-template-columns: 440px 1fr 440px !important;
+  gap: 32px !important;
+  align-items: stretch !important;
+}
+
+.article-card,
+.recipes-column .category-card {
+  width: 440px !important;
+  min-height: 240px !important;
+  height: 240px !important;
+  flex: none !important;
+}
+
+.hero-image-wrap img {
+  height: 610px !important;
+}
+
+.bottom-row {
+  display: grid !important;
+  grid-template-columns: 440px 1fr 440px !important;
+  gap: 32px !important;
+  align-items: center !important;
+  margin: 40px 0 32px !important;
+}
+
+.bottom-row .featured-card {
+  grid-column: 2 !important;
+  width: 440px !important;
+  height: 240px !important;
+  min-height: 240px !important;
+  margin: 0 auto !important;
+}
+
+.footer-quote-box .quote-author {
+  white-space: nowrap !important;
+  text-align: right !important;
+  font-size: 16px !important;
+}
+
+/* Адаптация только для телефонов и планшетов (не трогает версию для компьютера) */
+/* Мобильная версия: крупный читаемый текст и рубрика заметок справа сверху */
+@media (max-width: 900px) {
+  body {
+    padding: 10px 8px !important;
+    overflow-x: hidden !important;
+  }
+
+  main {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* 1. Шапка */
+  .masthead {
+    order: 1;
+    margin-bottom: 14px !important;
+  }
+
+  .masthead-rule {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+
+  .masthead-author {
+    align-items: center;
+  }
+
+  .masthead-author span {
+    font-size: 18px;
+  }
+
+  .brand {
+    font-size: 36px !important;
+  }
+
+    .masthead .subtitle {
+    font-size: 17px !important;
+    line-height: 1.3 !important;
+    gap: 8px;
+  }
+
+  .masthead .subtitle::before,
+  .masthead .subtitle::after {
+    width: 12px;
+  }
+
+  .editorial-spread,
+  .bottom-row {
+    display: contents !important;
+  }
+
+  /* 2. Главное фото */
+  .hero-column {
+    order: 2;
+    margin-bottom: 18px;
+  }
+
+  .hero-image-wrap img {
+    height: 230px !important;
+  }
+
+  .hero-copy {
+    margin-top: 10px !important;
+    padding: 10px 12px !important;
+  }
+
+  .hero-copy p {
+    font-size: 16px !important;
+  }
+
+  /* 3. Рецепты («Что приготовим?»): 3 в ряд */
+  .categories-column {
+    order: 5;
+    margin-bottom: 12px;
+    width: 100% !important;
+  }
+
+  /* 4. Цитата Поля Бокюза между рецептами и заметками */
+  .bottom-row .left-quote {
+    display: block !important;
+    order: 4;
+    width: 100% !important;
+    margin: 6px 0 16px !important;
+    padding: 4px 8px !important;
+  }
+
+  /* 5. Заметки («Свежие заметки»): 3 в ряд */
+  .articles-column {
+    order: 3;
+    margin-bottom: 16px;
+    width: 100% !important;
+  }
+
+  .article-list,
+  .category-list {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    width: 100% !important;
+  }
+
+  /* Единый высокий размер карточек (245px), чтобы шрифт был крупным */
+  .article-list .article-card,
+  .category-list .category-card {
+    box-sizing: border-box !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: 245px !important;
+    min-height: 245px !important;
+    max-height: 245px !important;
+    padding: 10px 8px !important;
+    margin: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-end !important;
+    position: relative !important;
+  }
+
+  /* Внутри заметок: номер слева сверху, название рубрики СПРАВА СВЕРХУ, остальное внизу */
+  .article-card .article-meta {
+    position: absolute !important;
+    top: 8px !important;
+    left: 8px !important;
+    right: 8px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    font-size: 10px !important;
+    line-height: 1.15 !important;
+    margin: 0 !important;
+  }
+
+  .article-card .article-meta span:last-child {
+    text-align: right !important;
+    margin-left: auto !important;
+  }
+
+  .article-card h3 {
+    font-size: 14px !important;
+    line-height: 1.15 !important;
+    margin-bottom: 5px !important;
+  }
+
+  .article-card p {
+    display: -webkit-box !important;
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 6px !important;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .article-card .article-footer {
+    font-size: 10px !important;
+    padding-top: 4px !important;
+    margin-top: 0 !important;
+  }
+
+  /* Внутри карточек рецептов: крупный читаемый текст внизу */
+  .category-card .category-number {
+    top: 8px !important;
+    left: 8px !important;
+    font-size: 11px !important;
+  }
+
+  .category-card .category-arrow {
+    top: 6px !important;
+    right: 8px !important;
+    font-size: 14px !important;
+  }
+
+  .category-card .category-copy {
+    position: absolute !important;
+    bottom: 8px !important;
+    left: 8px !important;
+    right: 8px !important;
+  }
+
+  .category-card .category-copy strong {
+    font-size: 15px !important;
+    line-height: 1.15 !important;
+  }
+
+  .category-card .category-sub {
+    display: block !important;
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    margin-top: 4px !important;
+    color: #F3D5B5 !important;
+  }
+
+  /* 6. Нижний ряд перед подвалом: блок 04 слева (такого же размера 1/3) + твоя цитата справа */
+  .bottom-row .featured-card {
+    order: 6;
+    box-sizing: border-box !important;
+    width: calc(33.333% - 4px) !important;
+    max-width: calc(33.333% - 4px) !important;
+    min-width: 0 !important;
+    height: 245px !important;
+    min-height: 245px !important;
+    max-height: 245px !important;
+    margin: 0 !important;
+    align-self: flex-start !important;
+  }
+
+  .bottom-row .featured-card .category-copy strong {
+    font-size: 15px !important;
+  }
+
+  .bottom-row .featured-card .category-sub {
+    display: block !important;
+    font-size: 11px !important;
+  }
+
+  .bottom-row .right-quote {
+    order: 7;
+    box-sizing: border-box !important;
+    width: calc(66.666% - 6px) !important;
+    margin-left: auto !important;
+    margin-top: -245px !important;
+    min-height: 245px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    padding: 8px 10px !important;
+  }
+
+  .footer-quote-box blockquote {
+    font-size: 16px !important;
+    line-height: 1.3 !important;
+    margin: 6px auto !important;
+  }
+
+  .footer-quote-box .quote-author {
+    white-space: normal !important;
+    text-align: center !important;
+    font-size: 13px !important;
+  }
+
+  /* 7. Подвал */
+  footer {
+    order: 8;
+    margin-top: 20px !important;
+  }
+
+  /* Галереи и статьи внутри модальных окон на телефоне */
+  .recipes-grid,
+  .recipes-grid.grid-seven {
+    grid-template-columns: 1fr !important;
+  }
+
+  .recipe-image-only {
+    height: auto !important;
+  }
+
+  .article-media,
+  .article-inline-media {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 0 16px 0 !important;
+  }
+
+  .modal-panel,
+  .article-modal-card {
+    padding: 18px 14px !important;
+  }
+
+  .modal-panel h2,
+  .article-modal-card h2 {
+    font-size: 24px !important;
+  }
+}
+
+/* Крупный текст со свободным интервалом и отступами на мобильном экране */
+@media (max-width: 900px) {
+  .article-list .article-card,
+  .category-list .category-card,
+  .bottom-row .featured-card {
+    height: 330px !important;
+    min-height: 330px !important;
+    max-height: 330px !important;
+    padding: 16px 14px !important;
+  }
+
+  /* Карточки рецептов и блок 04: свободный воздух между заголовком и описанием */
+  .category-card .category-copy,
+  .bottom-row .featured-card .category-copy {
+    bottom: 16px !important;
+    left: 14px !important;
+    right: 14px !important;
+  }
+
+  .category-card .category-copy strong,
+  .bottom-row .featured-card .category-copy strong {
+    font-size: 21px !important;
+    line-height: 1.3 !important;
+    margin-bottom: 10px !important;
+  }
+
+  .category-card .category-sub,
+  .bottom-row .featured-card .category-sub {
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    margin-top: 8px !important;
+  }
+
+  .category-card .category-number {
+    font-size: 12px !important;
+    top: 12px !important;
+    left: 14px !important;
+  }
+
+  /* Карточки заметок: увеличенный межстрочный интервал и отступы */
+  .article-card .article-meta {
+    font-size: 11px !important;
+    top: 12px !important;
+    left: 14px !important;
+    right: 14px !important;
+  }
+
+  .article-card h3 {
+    font-size: 19px !important;
+    line-height: 1.3 !important;
+    margin-bottom: 10px !important;
+  }
+
+  .article-card p {
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    margin-bottom: 14px !important;
+  }
+
+  .article-card .article-footer {
+    font-size: 12px !important;
+    padding-top: 8px !important;
+  }
+
+  /* Выравниваем правую цитату под высоту 330px блока 04 */
+  .bottom-row .right-quote {
+    margin-top: -330px !important;
+    min-height: 330px !important;
+  }
+
+    .bottom-row .left-quote blockquote,
+  .bottom-row .right-quote blockquote {
+    font-size: 17px !important;
+    line-height: 1.3 !important;
+  }
+
+  .bottom-row .left-quote .quote-author,
+  .bottom-row .right-quote .quote-author {
+    font-size: 13px !important;
+    margin-top: 8px !important;
+  }
+
+/* Показываем главное фото на телефоне целиком без обрезания */
+@media (max-width: 900px) {
+  .hero-image-wrap img {
+    height: auto !important;
+    width: 100% !important;
+    object-fit: contain !important;
+  }
+}
+

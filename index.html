@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Утро и Корица — Кулинарный журнал</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main>
+      <header class="masthead">
+      <div class="masthead-rule">
+        <div class="masthead-author">
+          <span>Авторский кулинарный журнал Олеси Е.</span>
+          <small>Выходит по субботам</small>
+        </div>
+        <span>Ноябрь, 2026</span>
+      </div>
+            <h1 class="brand">Утро <i>и</i> Корица</h1>
+      <p class="subtitle">Домашняя кухня для неспешных дней и уютных встреч</p>
+    </header>
+
+    <section class="editorial-spread">
+      <!-- Левая колонка: 3 статьи -->
+      <aside class="articles-column">
+        <div class="section-heading">
+          <p>Читать за чашкой кофе</p>
+          <h2>Свежие заметки</h2>
+        </div>
+
+        <div class="article-list">
+          <article class="article-card" data-article="ferritin">
+            <div class="article-top">
+              <div class="article-meta"><span>01</span><span>Здоровье и питание</span></div>
+              <h3>Как вернуть энергию и поднять ферритин с помощью еды</h3>
+              <p>Зачем организму внутренний «склад» железа, на какие цифры ориентироваться и что поставить на стол.</p>
+            </div>
+            <div class="article-footer"><span>5 минут</span><span>Читать →</span></div>
+          </article>
+
+          <article class="article-card" data-article="cinnamon">
+            <div class="article-top">
+              <div class="article-meta"><span>02</span><span>Психология и вкус</span></div>
+              <h3>Учёные доказали, что сладкоежки — самые добрые люди</h3>
+              <p>Откуда берётся тяга к десертам, при чём здесь гены и тепло из детства и как баловать себя без чувства вины.</p>
+            </div>
+            <div class="article-footer"><span>5 минут</span><span>Читать →</span></div>
+          </article>
+
+                    <article class="article-card" data-article="oven">
+            <div class="article-top">
+              <div class="article-meta"><span>03</span><span>Лёгкость и форма</span></div>
+              <h3>Что съесть, чтобы похорошеть за неделю без голодовок</h3>
+              <p>Как убрать отёки, вернуть сияние коже и лёгкость телу с помощью правильных ужинов и двух сытных салатов.</p>
+            </div>
+            <div class="article-footer"><span>5 минут</span><span>Читать →</span></div>
+          </article>
+          </div>
+      </aside>
+
+      <!-- Центральная колонка: Главное фото -->
+      <article class="hero-column">
+        <div class="hero-image-wrap">
+          <img src="images/rolling-dough.jpg" alt="Домашняя выпечка на деревянном столе" />
+          <span class="issue-stamp">Утро дома</span>
+        </div>
+        <div class="hero-copy">
+          <span class="ornament">✦</span>
+          <p>
+            С доброго утра начинается весь день, а за уютным столом рождаются самые тёплые идеи.
+            Здесь живут проверенные рецепты хрустящей пиццы, тёплых пирогов, ароматных булочек и домашних блюд для всей семьи,
+            от которых становится светлее в доме.
+          </p>
+        </div>
+      </article>
+
+      <!-- Правая колонка: 3 раздела выпечки -->
+      <aside class="categories-column">
+        <div class="section-heading">
+          <p>Выберите настроение</p>
+          <h2>Что приготовим?</h2>
+        </div>
+
+        <div class="category-list">
+          <button class="category-card" data-category="sweets" type="button">
+            <img src="images/bakery-spread.jpg" alt="Вкуснее, чем в кондитерской" />
+            <span class="category-shade"></span>
+            <span class="category-number">01</span>
+            <span class="category-copy">
+              <strong>Вкуснее, чем в кондитерской</strong>
+              <small class="category-sub">5 рецептов домашнего печенья и пирожных</small>
+            </span>
+            <span class="category-arrow">↗</span>
+          </button>
+
+          <button class="category-card" data-category="childhood" type="button">
+            <img src="images/cover-sweets.jpg" alt="Выпечка со вкусом детства" />
+            <span class="category-shade"></span>
+            <span class="category-number">02</span>
+            <span class="category-copy">
+              <strong>Выпечка со вкусом детства</strong>
+              <small class="category-sub">5 рецептов любимых лакомств</small>
+            </span>
+            <span class="category-arrow">↗</span>
+          </button>
+
+          <button class="category-card" data-category="fillings" type="button">
+            <img src="images/bliny.jpg" alt="Положи и съешь" />
+            <span class="category-shade"></span>
+            <span class="category-number">03</span>
+            <span class="category-copy">
+              <strong>Положи и съешь</strong>
+              <small class="category-sub">5 подборок лучших начинок для выпечки</small>
+            </span>
+            <span class="category-arrow">↗</span>
+          </button>
+        </div>
+      </aside>
+    </section>      
+    <section class="bottom-row">
+      <div class="footer-quote-box left-quote">
+        <div class="book-divider"><span>§</span></div>
+        <blockquote>
+          «Мне легко угодить - я согласен на совершенство»
+        </blockquote>
+        <cite class="quote-author">Поль Бокюз, французский шеф-повар</cite>
+      </div>
+
+      <button class="category-card featured-card" data-category="november" type="button">
+        <img src="images/november-cover.jpg" alt="Не хлебом единым" />
+        <span class="category-shade"></span>
+        <span class="category-number">04 · Спецвыпуск</span>
+        <span class="category-copy">
+          <strong>Не хлебом единым</strong>
+          <small class="category-sub">10 лучших рецептов для красивого застолья и душевных встреч</small>
+        </span>
+        <span class="category-arrow">↗</span>
+      </button>
+
+      <div class="footer-quote-box right-quote">
+        <div class="book-divider"><span>§</span></div>
+        <blockquote>
+          «Счастье — это когда в доме пахнет свежей выпечкой и никуда не нужно спешить»
+        </blockquote>
+        <cite class="quote-author">Олеся Е., автор журнала «Утро и Корица»</cite>
+      </div>
+    </section>
+    <footer>
+        <a href="#">О журнале</a>
+        <a href="#">Архив выпусков</a>
+        <a href="#">Письма читателей</a>
+        <a href="#">Мы в соцсетях</a>
+      </nav>
+      <p class="copyright">© 2026 Утро и Корица</p>
+    </footer>
+  </main>
+
+  <!-- Модальное окно галереи раздела -->
+  <div class="overlay hidden" id="galleryOverlay">
+    <div class="modal-panel">
+      <button class="close-btn" id="closeGallery" type="button">×</button>
+      <p class="kicker">Собрано с теплом</p>
+      <h2 id="galleryTitle">Название раздела</h2>
+      <p class="modal-intro">Нажмите на карточку, чтобы увеличить рецепт и прочитать подробности</p>
+      <div class="recipes-grid" id="recipesGrid"></div>
+    </div>
+  </div>
+
+  <!-- Лайтбокс увеличенного рецепта -->
+  <div class="overlay hidden" id="lightboxOverlay">
+    <div class="lightbox-card">
+      <button class="close-btn" id="closeLightbox" type="button">×</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-text">
+        <span class="time-badge" id="lightboxTime"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно статьи -->
+  <div class="overlay hidden" id="articleOverlay">
+    <div class="article-modal-card">
+      <button class="close-btn" id="closeArticle" type="button">×</button>
+      <div class="article-modal-layout">
+        <div class="article-modal-media">
+          <img id="articleModalImg" src="" alt="" />
+        </div>
+        <div class="article-modal-body">
+          <span class="kicker" id="articleModalTag"></span>
+          <h2 id="articleModalTitle"></h2>
+          <div class="article-modal-text" id="articleModalText"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+<main>
+</body>
+</html>
